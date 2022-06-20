@@ -5,3 +5,5 @@ Welcome to the Better-Reads wiki!
 [Database Schema](./database-schema)
 
 [User Stories](./user-stories)
+
+[Score Card Link]()
