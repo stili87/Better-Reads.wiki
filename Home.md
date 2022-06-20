@@ -5,7 +5,3 @@ Welcome to the Better-Reads wiki!
 [Database Schema](./database-schema)
 
 [User Stories](./user-stories)
-
-[API Documentation](./api-documentation)
-
-[Front End Routes](./front-end-routes)
