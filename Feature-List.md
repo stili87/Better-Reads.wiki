@@ -14,7 +14,7 @@
 * Ability to Delete a Review
 * Ability to See all Review
 ## Read Status (will read, have read, etc.)
-* Ability to set Read Status, and Change Read Status
+* Ability to set Read Status, and Change Read Status(read, want to read, currently reading).
 ## Bonus: Search across multiple models
 * Search by name, author, tag. 
 ## Bonus: Tags
