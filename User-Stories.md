@@ -1,3 +1,36 @@
+# Bookshelves
+
+### View Bookshelves
+* As a logged in user, I want to be able to view custom bookshelves I've created, and also view
+the default bookshelves (Read, Want to Read, Currently Reading)
+  * When I'm on the `/bookshelves` page:
+    * I can view ALL my books (maybe only the first ~20 or so?)
+    * I can click to get more details about a specific book
+    * I can edit my rating for a book
+    * I can write/edit a review for a book (link to `/reviews`)
+
+### View A Specific Bookshelf (including defaults)
+* As a logged in user, I can view a specific bookshelf to see all the books added to it
+  * When I'm on the `/bookshelves/:id` page:
+    * I can view all my books added to this bookshelf
+    * I can click to get more details about a specific book
+
+### Create Bookshelves
+* As a logged in user, I want to be able to create custom bookshelves to add books to
+  * When I'm on the `/bookshelves` page:
+    * I can add and create a new bookshelf to view
+
+### Update Bookshelves
+* As a logged in user, I want to be able to update the books that are added to the bookshelf
+  * When I'm on the `/bookshelves` and `/bookshelves/:id` pages:
+    * I can remove books from my bookshelf(es)
+    * I can change which bookshelf the book belongs to
+
+### Delete Bookshelves
+* As a logged in user, I want to be able to delete my custom bookshelves
+  * When I'm on the `/bookshelves` page:
+    * I can delete a bookshelf I've created
+
 # Reviews
 
 ## Viewing Reviews
@@ -56,3 +89,4 @@
   * When I'm on the `/:bookId` page:
     * I can switch the read status on the books.
       * So that I can keep track of my books.
+
