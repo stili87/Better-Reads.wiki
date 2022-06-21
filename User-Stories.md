@@ -4,7 +4,7 @@
 * As a logged in user, I want to be able to view custom bookshelves I've created, and also view
 the default bookshelves (Read, Want to Read, Currently Reading)
   * When I'm on the `/bookshelves` page:
-    * I can view ALL my books (maybe only the first ~20 or so?)
+    * I can view ALL my books
     * I can click to get more details about a specific book
     * I can edit my rating for a book
     * I can write/edit a review for a book (link to `/reviews`)
