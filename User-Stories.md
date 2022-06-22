@@ -15,6 +15,7 @@
 
   #### Creation
 	* When the user `redirects` the new book will have fields that include: 
+```
     | Parameter | Type     | Description                       |
     | :-------- | :------- | :-------------------------------- |
     | `title`      | `string` | user can write the title of the book | 
@@ -23,6 +24,7 @@
     | `description`      | `string` | user will have field to enter description |  
     | `coverUrl`      | `string` | user will have field to enter the pictureUrl | 
     | `publishDate`      | `date` | user will have selection date field.|  
+```
 
   #### Delete 
   * The user will have an option in the `/books` url to delete the book by pressing an `X` on the right side of it 
@@ -31,6 +33,8 @@
   * The user will have the option to edit a book's information when clicked on the book. The
   `redirect` will head to `/books/:id`
 	* When the user `redirects` the new book will have fields that include: 
+
+```
     | Parameter | Type     | Description                       |
     | :-------- | :------- | :-------------------------------- |
     | `title`      | `string` | user can write the title of the book | 
@@ -39,7 +43,7 @@
     | `description`      | `string` | user will have field to enter description |  
     | `coverUrl`      | `string` | user will have field to enter the pictureUrl | 
     | `publishDate`      | `date` | user will have selection date field.|   
-  
+  ```
 
 
 
