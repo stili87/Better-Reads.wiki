@@ -1,3 +1,48 @@
+# Books
+
+### Conditional Authorization
+
+### Unauthorized 
+* As an unregistered and unauthorized user when an individual goes to the `/books` url then we will be met with an instant login
+    * Redirected to `/login`
+
+### Authorized 
+* As a registered user, when I head to the `/books` url, then we will have a collection of books.
+  #### Read
+  * The user will be able to go to `/books` and be able to see 
+	* There would be a collection of `bookshelves` on the right to be selected and displaying all the books inside the collection. 
+	* The user will also have the ability to click a button that `redirects` to the addition of a new book.
+
+  #### Creation
+	* When the user `redirects` the new book will have fields that include: 
+    | Parameter | Type     | Description                       |
+    | :-------- | :------- | :-------------------------------- |
+    | `title`      | `string` | user can write the title of the book | 
+    | `author`      | `string` | user will have field to enter author name|  
+    | `subheading`      | `string` | user will have field to enter subheading|  
+    | `description`      | `string` | user will have field to enter description |  
+    | `coverUrl`      | `string` | user will have field to enter the pictureUrl | 
+    | `publishDate`      | `date` | user will have selection date field.|  
+
+  #### Delete 
+  * The user will have an option in the `/books` url to delete the book by pressing an `X` on the right side of it 
+
+  #### Update
+  * The user will have the option to edit a book's information when clicked on the book. The
+  `redirect` will head to `/books/:id`
+	* When the user `redirects` the new book will have fields that include: 
+    | Parameter | Type     | Description                       |
+    | :-------- | :------- | :-------------------------------- |
+    | `title`      | `string` | user can write the title of the book | 
+    | `author`      | `string` | user will have field to enter author name|  
+    | `subheading`      | `string` | user will have field to enter subheading|  
+    | `description`      | `string` | user will have field to enter description |  
+    | `coverUrl`      | `string` | user will have field to enter the pictureUrl | 
+    | `publishDate`      | `date` | user will have selection date field.|   
+  
+
+
+
 # Bookshelves
 
 ### View Bookshelves
