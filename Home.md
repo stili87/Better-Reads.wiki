@@ -6,4 +6,6 @@ Welcome to the Better-Reads wiki!
 
 [User Stories](./user-stories)
 
+[API Routes](./api-routes)
+
 [Score Card Link]()
