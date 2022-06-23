@@ -8,4 +8,6 @@ Welcome to the Better-Reads wiki!
 
 [API Routes](./api-routes)
 
+[Wire Frames](./wire-frames)
+
 [Score Card Link](https://docs.google.com/spreadsheets/d/1AmYD39j2FO0reC8VThEZT6VX1D5LkYxRgphcNm-b2QA/edit#gid=432232862)
