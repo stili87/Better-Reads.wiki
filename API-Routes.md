@@ -32,6 +32,6 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may mark their read status of a book, edit the read status of a book without causing a refresh/redirect.  A route will also be able to grab current read status for a particular book for a particular user.
 
   * `GET /api/readstatus` - get the read status for a particular book for a particular user.
-  * `POST /api/reviews` - create new read status for a particular book for a particular user.
-  * `PUT /api/reviews` - edit read status for a particular book for a particular user.
-  * `DELETE /api/reviews` - delete a read status for a particular book for a particular user.
+  * `POST /api/readstatus` - create new read status for a particular book for a particular user.
+  * `PUT /api/readstatus` - edit read status for a particular book for a particular user.
+  * `DELETE /api/readstatus` - delete a read status for a particular book for a particular user.
