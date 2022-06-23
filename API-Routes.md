@@ -15,8 +15,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `GET /api/bookshelves` - get all user specific bookshelves in the database
   * `POST /api/bookshelves` - create  new bookshelf
-  * `PUT /api/bookshelves` - edit a user's created bookshelf
-  * `DELETE /api/bookshelves` - delete a user's bookshelf
+  * `PUT /api/bookshelves/:id` - edit a user's created bookshelf
+  * `DELETE /api/bookshelves/:id` - delete a user's bookshelf
 
 ## Reviews
 
