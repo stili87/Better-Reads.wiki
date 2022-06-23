@@ -6,8 +6,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `GET /api/books` - get all books in the database
   * `POST /api/books` - create  new book
-  * `PUT /api/books` - edit a user's created book
-  * `DELETE /api/books` - delete a user's book
+  * `PUT /api/books/:id` - edit a user's created book
+  * `DELETE /api/books/:id` - delete a user's book
 
 ## Bookshelves
 
